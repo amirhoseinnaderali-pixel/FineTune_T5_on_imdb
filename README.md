@@ -1,11 +1,11 @@
-# Project Repository: Fine-tuning T5 with Various Methods
+# T5 adaptation on IMDb · Coursework
 
 ## Overview
 
 This repository contains code and notebooks for fine-tuning the T5 model using different methods. The primary objectives of this project are:
 
 1. Implement and explore fine-tuning methods such as Soft Prompt, Adapter, LoRA, and Full Fine-tuning from scratch.
-2. Fine-tune T5 with the aforementioned methods using PEFT (Prompt Engineering Fine-Tuning), OpenDelta, and AdapterHub.
+2. Fine-tune T5 with the aforementioned methods using PEFT (Parameter-Efficient Fine-Tuning), OpenDelta, and AdapterHub.
 3. Conduct a comprehensive comparison of accuracy and the number of parameters trained for each fine-tuning method.
 
 ## Repository Structure
